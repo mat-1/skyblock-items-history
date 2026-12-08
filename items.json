@@ -1,6 +1,6 @@
 {
   "success": true,
-  "lastUpdated": 1796233080325,
+  "lastUpdated": 1796688231362,
   "items": [
     {
       "material": "PAPER",
@@ -29024,7 +29024,7 @@
         "signature": "QIkxLTUy6Vyuwk/MIKWCkjVyDGXo8ToS+62LiMSwZLAEFnXK9V0ZFEPJ20HBqR/UhB652Uh22OybRiXbY8jMjVvMbypjPiizePSS7+inI1wDZxUm1LbbaRa0MeDTNkDwjt4KkMjrMYTRE0hN2ep0SYUZh0wdoSs2bqd2CrZ/YXx+wLXmbQw8eyPACzrH4nbwDQELez4Wl//wubq6WgbwB7/gp9z1i5CBlqZWvEboXilwtyWkO4hXTYtLtGA/acWqFX9XCLSTrfm/O9g1Xu/8L6xttPpXlTq1facTneuCROQxUvUtoz3FtxMIMYkGp7mF0blvNhd+Kc+2eNj+wfAGCbn0hj2dsSxhsvsP08EtOpgXNObl5mu08WKjCEgXGYh8kWqlJiUYB5PeFlknjUbyTvivd2PGBU78F00Jh00cJSq1m+TP94YBEF/Ni5WtsCQ4FPPCv+E1Tx7mtbPmvJkE6Fbn4UUm0pCspLHpVXPjQHR8bHIWn3g0/GX9oKG6U07+/tLVIfUMccHnr4VIdfIawSNx2mqdbDnM4F+TgK3WC07vemMXeQF0XCDppbNIllLqQ4AW9zahu316G4z0r8TsqgfXQh+U+OYIhmRh6mqJgp39Etln6+OSqGkV5kSEwZuQm/EJY2r2VUaqhXECXI9V7yPufGWW+Ws02YGb7ej115k="
       },
       "name": "Hegemony Artifact",
-      "obtainment": "Purchased from the %%dark_purple%%Darker Auction%%gray%% when %%light_purple%%Mayor Scorpius%%gray%% is in office.",
+      "obtainment": "Purchased at the %%dark_purple%%Dark Auction%%gray%%.",
       "category": "ACCESSORY",
       "tier": "LEGENDARY",
       "unstackable": true,
